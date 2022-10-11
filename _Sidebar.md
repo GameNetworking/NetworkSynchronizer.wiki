@@ -1,2 +1,2 @@
-- [Home](https://github.com/GodotNetworking/network_synchronizer/wiki/Actions)
+- [Home](https://github.com/GodotNetworking/network_synchronizer/wiki)
 - [Actions](https://github.com/GodotNetworking/network_synchronizer/wiki/Actions)
