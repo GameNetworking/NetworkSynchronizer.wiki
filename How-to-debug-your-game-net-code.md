@@ -4,13 +4,13 @@ To debug your game net code you can use the builtin debugger, that will allow yo
 
 ## Use it in three steps.
 
-#### 1. Enable the debugger
+### 1. Enable the debugger
 As first thing you want to enable the `SceneSynchronizerDebugger` as by default it's disabled; you can enable it by set the godot project settings property `NetworkSynchronizer/debugger/dump_enabled` to `true`.
 
-#### 2. Enable the debugger
+### 2. Enable the debugger
 By default, the debugger fetches a bunch of useful information from all the networked nodes; however, if you want to also fetch information from some other nodes you can add the class name to the project settings `NetworkSynchronizer/debugger/dump_classes`: the debugger will fetch information from any node that inherits the classes you add to that list.
 
-#### 3. Just reproduce the behaviour to debug
+### 3. Just reproduce the behaviour to debug
 Now that the debugger is enabled all you have to do is to open the Client/Server instances and reproduce the behaviour you want to analyze. Once you have reproduced the issue, you can simply close the instances.
 
 Now navigate to your `godot/bin` directory to find a newly created directory: `net-sync-debugs/dump`. Navigate into it.
