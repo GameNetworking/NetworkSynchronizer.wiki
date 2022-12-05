@@ -1,5 +1,5 @@
 - [Home](https://github.com/GodotNetworking/network_synchronizer/wiki)
-- Features
+- **Features**
   - [Actions](https://github.com/GodotNetworking/network_synchronizer/wiki/Actions)
-- Debugging
+- **Debugging**
   - [How to debug your game netcode](https://github.com/GodotNetworking/network_synchronizer/wiki/How-to-debug-your-game-net-code)
