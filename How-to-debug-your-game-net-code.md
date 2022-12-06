@@ -57,5 +57,20 @@ By comparing the variables between the client and server, you can  gather useful
 >
 > ⚠️ This symbol is used to signal that the value is different between server and client. 
 
-#### 
-....
+#### The log
+
+The log view is really interesting. By organizing the log per node, it tells a lot of useful information about the processing, on both serer and client.
+
+For example in this view you can compare the data written on the `DataBuffer` on client with the one read on the server, and figure out why the node de-sync.
+
+![Screenshot from 2022-12-06 09-41-59](https://user-images.githubusercontent.com/8342599/205862372-d2ac0b8e-2d45-4048-b34a-e1d0d43057cf.png)
+
+## The API
+
+You can actively interact with the debugger, even from GDScript.
+Here a list of API to write messages; that can be used to mark important information about the game play, that will give even more insight about the processing.
+```cpp
+void debug_print(Node *p_node, const String &p_message, bool p_silent = false);
+void debug_warning(Node *p_node, const String &p_message, bool p_silent = false);
+void debug_error(Node *p_node, const String &p_message, bool p_silent = false);
+```
