@@ -5,13 +5,13 @@ To debug your game net code, you can use the built-in debugger, that will allow 
 ## Use it in three steps.
 
 ### 1. Enable the debugger
-As first thing you want to enable the `SceneSynchronizerDebugger` as by default it's disabled; you can enable it by set the godot project settings property `NetworkSynchronizer/debugger/dump_enabled` to `true`.
+As the first thing you want to enable the `SceneSynchronizerDebugger` as by default it's disabled; you can enable it by set the godot project settings property `NetworkSynchronizer/debugger/dump_enabled` to `true`.
 
 ### 2. Enable the debugger
 By default, the debugger fetches a bunch of useful information from all the networked nodes; however, if you want to also fetch information from some other nodes you can add the class name to the project settings `NetworkSynchronizer/debugger/dump_classes`: the debugger will fetch information from any node that inherits the classes you add to that list.
 
 ### 3. Just reproduce the behaviour to debug
-Now that the debugger is enabled all you have to do is to open the Client/Server instances and reproduce the behaviour you want to analyze. Once you have reproduced the issue, you can simply close the instances.
+Now that the debugger is enabled, all you have to do is to open the Client/Server instances and reproduce the behaviour you want to analyze. Once you have reproduced the issue, you can simply close the instances.
 
 Now navigate to your `godot/bin` directory to find a newly created directory: `net-sync-debugs/dump`. Navigate into it.
 
@@ -31,7 +31,7 @@ Launch it using the command `python debugger.py`
 
 ## The UI
 
-The UI is composed by 5 sections type.
+The UI is composed by 5 panels.
 
 ![Screenshot from 2022-12-05 14-59-06](https://user-images.githubusercontent.com/8342599/205656678-308a731b-5e9b-486b-b742-923b3a7b3a79.png)
 
@@ -50,8 +50,7 @@ The 4th panel shows the nodes status: essentially the debugger dumps the node va
 
 ![Screenshot from 2022-12-06 09-10-33](https://user-images.githubusercontent.com/8342599/205856190-3bdae97a-8e4a-4d14-bd00-447a7a7475fa.png)
 
-
-By comparing the variables between the client and server, you can  gather useful information: For example you can figure out why a registered variable de-sync.
+The 4th panel shows the nodes' status: essentially, the debugger dumps the node variables before starting the frame and after.
 
 > 🔄 This symbol is used to signal that the variable is tracked by the `NetworkSynchronizer`.
 >
@@ -61,14 +60,14 @@ By comparing the variables between the client and server, you can  gather useful
 
 The log view is really interesting. By organizing the log per node, it tells a lot of useful information about the processing, on both serer and client.
 
-For example in this view you can compare the data written on the `DataBuffer` on client with the one read on the server, and figure out why the node de-sync.
+For example, in this view you can compare the data written on the `DataBuffer` on client with the one read on the server, and figure out why the node de-sync.
 
 ![Screenshot from 2022-12-06 09-41-59](https://user-images.githubusercontent.com/8342599/205862372-d2ac0b8e-2d45-4048-b34a-e1d0d43057cf.png)
 
 ## The API
 
 You can actively interact with the debugger, even from GDScript.
-Here a list of API to write messages; that can be used to mark important information about the game play, that will give even more insight about the processing.
+Here is a list of API to write messages; that can be used to mark important information about the game play, that will give even more insight about the processing.
 ```cpp
 void debug_print(Node *p_node, const String &p_message, bool p_silent = false);
 void debug_warning(Node *p_node, const String &p_message, bool p_silent = false);
