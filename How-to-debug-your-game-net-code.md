@@ -47,9 +47,15 @@ The next thing you want to do is to select the nodes to debug (using the 2nd pan
 
 #### The nodes status
 The 4th panel shows the nodes status: essentially the debugger dumps the node variables before starting the frame and after.
-![Screenshot from 2022-12-05 16-21-03](https://user-images.githubusercontent.com/8342599/205675138-10667499-c7a2-4e11-a83e-b75e8a2a539f.png)
+
+![Screenshot from 2022-12-06 09-10-33](https://user-images.githubusercontent.com/8342599/205856190-3bdae97a-8e4a-4d14-bd00-447a7a7475fa.png)
+
 
 By comparing the variables between the client and server, you can  gather useful information: For example you can figure out why a registered variable de-sync.
+
+> 🔄 This symbol is used to signal that the variable is tracked by the `NetworkSynchronizer`.
+>
+> ⚠️ This symbol is used to signal that the value is different between server and client. 
 
 #### 
 ....
