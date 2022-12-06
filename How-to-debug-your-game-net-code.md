@@ -1,6 +1,6 @@
 To debug your game net code you can use the builtin debugger, that will allow you to fetch node data per each frame.
 
-!TODO add an image here! 
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/8342599/205848235-e9e93ab9-e8a3-4e87-a7c5-9cc4c75118ce.gif)
 
 ## Use it in three steps.
 
