@@ -13,7 +13,7 @@ By default, the debugger fetches a bunch of useful information from all the netw
 ### 3. Just reproduce the behaviour to debug
 Now that the debugger is enabled, all you have to do is to open the Client/Server instances and reproduce the behaviour you want to analyze. Once you have reproduced the issue, you can simply close the instances.
 
-Now navigate to your `godot/bin` directory to find a newly created directory: `net-sync-debugs/dump`. Navigate into it.
+Now navigate to the directory containing the godot executable to find a newly created sub directory: `net-sync-debugs/dump`. Navigate into it.
 
 There you will find the `debugger.py` (a python UI to help you navigate the debugged frames).
 
