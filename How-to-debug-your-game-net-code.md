@@ -1,4 +1,4 @@
-To debug your game net code you can use the builtin debugger, that will allow you to fetch node data per each frame.
+To debug your game net code, you can use the built-in debugger, that will allow you to fetch node data per each frame.
 
 ![ezgif com-gif-maker(1)](https://user-images.githubusercontent.com/8342599/205854016-45144242-2191-482f-91c6-9973f1602f1d.gif)
 
